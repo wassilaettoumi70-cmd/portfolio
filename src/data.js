@@ -14,6 +14,7 @@ export const profile = {
 export const tools = ['React', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'PHP', 'Laravel', 'Node.js', 'Express.js', 'Python', 'MySQL', 'MongoDB', 'Git', 'Jira', 'Postman']
 export const stats = [{ v: '3', l: 'Projets' }, { v: '1', l: 'Stage' }, { v: '2027', l: 'Diplôme ISTA' }]
 export const projects = [
+  { cat: 'Full-Stack', title: 'DocuMind AI', desc: 'Application web IA permettant d’analyser des PDF, générer des résumés et répondre aux questions sur leur contenu.', stack: ['Node.js', 'React', 'Tailwind CSS', 'Express','MongoDB'], github: 'https://github.com/wassilaettoumi70-cmd/documind-ai.git', demo: '' , image: '/projects/documind.png' },
   { cat: 'Full-Stack', title: 'Site e-commerce', desc: 'Boutique en ligne avec catalogue, panier et gestion des commandes.', stack: ['PHP', 'JavaScript', 'MySQL'], github: '', demo: '',image: '/projects/ecommerce.png' },
   { cat: 'Full-Stack', title: 'Réservation hôtelière', desc: 'Application de réservation de chambres avec gestion des disponibilités.', stack: ['PHP', 'JavaScript', 'MySQL'], github: '', demo: ''  , image: '/projects/hotel.png'},
   { cat: 'Python / React', title: 'Détection des maladies', desc: 'Application web qui aide à détecter des maladies à partir de données saisies.', stack: ['Python', 'Flask', 'React', 'MySQL'], github: '', demo: '' , image: '/projects/maladies.png' },
